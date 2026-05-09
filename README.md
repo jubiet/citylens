@@ -1,6 +1,6 @@
 # CityLens 🌍
 
-**Generative relocation briefs — a different interface for every person.**
+**Generative relocation briefs — A tailored interface for every globetrotter.**
 
 Built at the AI Tinkerers × Google DeepMind × CopilotKit Global Generative UI Hackathon, May 9 2026.
 
@@ -10,7 +10,7 @@ Built at the AI Tinkerers × Google DeepMind × CopilotKit Global Generative UI 
 
 CityLens generates a completely different interactive dashboard for every person planning a relocation. Not a chatbot. Not a form. The AI agent decides what interface you need based on who you are, where you're from, and how long you're staying.
 
-A student moving from Seoul to London gets different cards than a family relocating from London to Toronto — different categories, different scoring baselines, different visual atmosphere. Same app. Different interface. That's generative UI.
+A student moving from Seoul to London gets different cards than a family relocating from London to Toronto. Different categories, different scoring baselines, different visual atmosphere. Same app. Different interfaces for generative UI.
 
 ---
 
